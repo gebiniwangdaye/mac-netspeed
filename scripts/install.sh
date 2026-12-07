@@ -83,7 +83,7 @@ launchctl bootstrap "gui/$(id -u)" "$PLIST"
 
 sleep 2
 if pgrep -f "NetSpeed.app/Contents/MacOS/NetSpeed" >/dev/null; then
-  echo "✅ 安装完成！菜单栏右上角应已显示实时网速（形如 ↓1.2M ↑340K）"
+  echo "✅ 安装完成！菜单栏右上角应已显示实时网速（形如 ↓14 ↑8）"
 else
   echo "⚠️ 进程未检测到，请手动执行: open \"$APP\""
 fi
